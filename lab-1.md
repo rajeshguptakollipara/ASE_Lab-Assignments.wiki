@@ -9,4 +9,16 @@ A user can create an account and add friends using their mobile number or email 
 pdf file github link:
 https://github.com/rajeshguptakollipara/ASE_LabAssignments/blob/master/Lab%201/documentation/chat%20application.pdf 
 
-2:
+2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+
+
+
+3) Create Wiki page. Create a wiki page for your lab assignment through Github.
+
+
+
+
+
+4) Create GitHub Account. Create a repository in remote Github. Clone it to local machine.
+Create 2 (Source and Documentation) directories in local github.
+Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
