@@ -11,6 +11,16 @@ https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/tree/master/Lab%201/
 
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
+BOARD:-
+https://github.com/rajeshguptakollipara/project#boards?repos=66700645
+
+3 ITERATION & TASKS:-
+https://github.com/rajeshguptakollipara/project/milestones
+
+
+
+ANALYTICS GRAPH:-
+https://github.com/rajeshguptakollipara/project/milestones#burndown
 
 
 3) Create Wiki page. Create a wiki page for your lab assignment through Github.
@@ -29,3 +39,4 @@ Screen shot for class diagram:
 https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/tree/master/Lab%201/documentation
 
 Screen shot for analytics graph:
+https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/commit/c50ac1d14e79c29c3e9bc28dacceee5e04712511
