@@ -1,2 +1,2 @@
 Lab 5
-[[ASE_Lab-Assignments/Lab 5/documentation/Capture.PNG]]
+![image](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%205/documentation/Capture.PNG)
