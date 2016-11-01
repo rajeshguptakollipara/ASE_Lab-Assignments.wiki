@@ -1,4 +1,6 @@
 Lab 10
+
+
 Using 
 db.collection('ase10').insertOne, we have inserted document
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/insertweb.PNG)
