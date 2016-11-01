@@ -12,3 +12,10 @@ Then start the client
 
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%209/documentation/9.PNG)
 
+![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%209/documentation/home_page.png)
+
+![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%209/documentation/json_demo.png)
+
+![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%209/documentation/search_results_park.png)
+
+
