@@ -5,12 +5,16 @@ Using
 db.collection('ase10').insertOne, we have inserted document
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/insertweb.PNG)
 
+The inserted document
+
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/insert.PNG)
 
 
 db.collection('ase10').find is used to find and authenticate login
 
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/read.PNG)
+
+
 
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/update%20and%20delete.PNG)
 
