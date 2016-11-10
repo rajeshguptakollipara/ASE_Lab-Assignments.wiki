@@ -26,6 +26,10 @@ to delete an document
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab105.PNG)
 
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab106.PNG)
+
+
+
+final database after deletion
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab107.PNG)
 
 
