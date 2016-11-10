@@ -3,6 +3,14 @@ url for aws
 
 Lab 10
 
+![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab101.PNG)
+
+![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab102.PNG)
+
+
+
+
+
 
 Using 
 db.collection('ase10').insertOne, we have inserted document
