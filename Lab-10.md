@@ -25,3 +25,6 @@ db.collection('demoase').updateOne is used to update
 db.collection('demoase').deleteOne is used to delete
 
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/deletedb.PNG)
+
+
+ [link for aws]( URL: Sample-env.tzhahzebya.us-west-2.elasticbeanstalk.com)
