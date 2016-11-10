@@ -3,13 +3,25 @@ url for aws
 
 Lab 10
 
+CRUD OPERATIONS:
+
+To create connection
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab101.PNG)
 
+
+To insert a document
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab102.PNG)
+
+the inserted document is the last one
 
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab103.PNG)
 
+
+To update the university fro umkc to university of missouri-kansas city and changed the mail
+
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab104.PNG)
+
+to delete an document
 
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/lab105.PNG)
 
