@@ -27,4 +27,7 @@ db.collection('demoase').deleteOne is used to delete
 ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/deletedb.PNG)
 
 
- [link for aws]( Sample-env.tzhahzebya.us-west-2.elasticbeanstalk.com)
+ ![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/ase10.1.PNG)
+
+![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/ase10.1.1.PNG)
+![img](https://github.com/rajeshguptakollipara/ASE_Lab-Assignments/blob/master/Lab%2010/documentation/ase10.2.PNG)
